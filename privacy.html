@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en" data-policy-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | NoDelay</title>
+  <meta name="description" content="Privacy Policy for NoDelay: local tasks and action records, Apple purchases, and support contact information.">
+  <script>
+    (() => {
+      const storageKey = "action-start-page-language";
+      let language;
+
+      try {
+        language = localStorage.getItem(storageKey);
+      } catch (_) {
+        language = null;
+      }
+
+      if (language !== "zh-CN" && language !== "en") {
+        language = "en";
+      }
+
+      document.documentElement.dataset.policyLanguage = language;
+      document.documentElement.lang = language;
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #f7f3ed;
+      --paper: #fffaf3;
+      --text: #1f2933;
+      --muted: #667085;
+      --line: #e6ded2;
+      --accent: #7b5f43;
+      --accent-soft: #efe3d2;
+      --card: #fffdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      line-height: 1.72;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(123, 95, 67, 0.10), transparent 32rem),
+        linear-gradient(180deg, var(--bg), #fbf7f0 52%, #f8f5ef);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(123, 95, 67, 0.35);
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    html[data-policy-language="zh-CN"] .policy[data-policy-language="en"],
+    html[data-policy-language="en"] .policy[data-policy-language="zh-CN"] {
+      display: none;
+    }
+
+    .hero-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .language-switcher {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      flex: 0 0 auto;
+    }
+
+    .language-button {
+      min-height: 36px;
+      padding: 6px 2px 5px;
+      border: 0;
+      border-bottom: 1.5px solid transparent;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .language-button[aria-pressed="true"] {
+      color: var(--accent);
+      border-bottom-color: currentColor;
+    }
+
+    .language-button:focus-visible {
+      outline: 3px solid rgba(123, 95, 67, 0.28);
+      outline-offset: 2px;
+    }
+
+    .hero {
+      padding: 44px 40px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: rgba(255, 250, 243, 0.92);
+      box-shadow: 0 24px 70px rgba(84, 62, 38, 0.10);
+    }
+
+    .eyebrow {
+      margin: 0;
+      padding-top: 8px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -0.04em;
+    }
+
+    .subtitle {
+      max-width: 720px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+      color: #4b5563;
+      font-size: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 32px;
+      padding: 5px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fffdf8;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 26px;
+      margin-top: 28px;
+    }
+
+    nav {
+      position: sticky;
+      top: 18px;
+      align-self: start;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 253, 248, 0.86);
+      backdrop-filter: blur(16px);
+    }
+
+    nav .nav-title {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    nav ol {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    nav li {
+      margin: 8px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .sections {
+      min-width: 0;
+    }
+
+    section {
+      margin-bottom: 18px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 250, 243, 0.92);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 17px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fffdf8;
+    }
+
+    table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: #344054;
+      background: var(--accent-soft);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .good {
+      font-weight: 700;
+      color: #245c45;
+    }
+
+    .no {
+      font-weight: 700;
+      color: #6f3d26;
+    }
+
+    .callout {
+      margin: 18px 0 4px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      background: #fff6e8;
+      color: #4c3928;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer {
+      margin-top: 22px;
+      padding: 22px 6px 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 840px) {
+      .page {
+        padding: 24px 14px 52px;
+      }
+
+      .hero {
+        padding: 30px 22px;
+        border-radius: 22px;
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        position: static;
+      }
+
+      section {
+        padding: 24px 20px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .page {
+        padding: 12px 10px 40px;
+      }
+
+      .hero {
+        padding: 24px 18px;
+        border-radius: 20px;
+      }
+
+      .language-button {
+        min-height: 44px;
+        padding: 9px 2px 7px;
+      }
+
+      .subtitle {
+        font-size: 15px;
+      }
+
+      .pill {
+        min-height: 30px;
+        padding: 4px 10px;
+      }
+
+      nav {
+        padding: 16px;
+        border-radius: 20px;
+      }
+
+      nav ol {
+        columns: 2;
+        column-gap: 24px;
+      }
+
+      .policy[lang="en"] nav ol {
+        columns: 1;
+      }
+
+      nav li {
+        break-inside: avoid;
+        margin: 6px 0;
+      }
+
+      section {
+        padding: 22px 18px;
+        border-radius: 20px;
+      }
+
+      h2 {
+        font-size: 21px;
+      }
+
+      .table-wrap {
+        overflow: visible;
+        border: 0;
+        background: transparent;
+      }
+
+      table,
+      thead,
+      tbody,
+      tr,
+      th,
+      td {
+        display: block;
+        width: 100%;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      tbody {
+        display: grid;
+        gap: 10px;
+      }
+
+      tr {
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--card);
+      }
+
+      td {
+        padding: 3px 0;
+        border: 0;
+      }
+
+      td:first-child {
+        font-weight: 700;
+      }
+
+      .small {
+        font-size: 14px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        max-width: none;
+        padding: 0;
+      }
+
+      .language-switcher {
+        display: none;
+      }
+
+      .hero, section, nav {
+        box-shadow: none;
+        background: #fff;
+        border-color: #d0d5dd;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+      }
+
+      a {
+        color: inherit;
+        border-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="policy" data-policy-language="en" lang="en">
+      <header class="hero">
+        <div class="hero-topbar">
+          <p class="eyebrow">NoDelay</p>
+          <div class="language-switcher" role="group" aria-label="语言 / Language">
+            <button class="language-button" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button class="language-button" type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="false">简体中文</button>
+          </div>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Your tasks and action records stay on your device. This policy explains local data, Apple purchases, and information you choose to send to support.</p>
+        <div class="meta"><span class="pill">Last updated: October 3, 2026</span></div>
+      </header>
+      <div class="layout">
+        <nav aria-label="Contents">
+          <p class="nav-title">Contents</p>
+          <ol>
+              <li><a href="#en-scope">Scope</a></li>
+              <li><a href="#en-local-data">Data on Your Device</a></li>
+              <li><a href="#en-apple">Apple Purchases and Backups</a></li>
+              <li><a href="#en-permissions">System Permissions</a></li>
+              <li><a href="#en-support-data">Information You Send to Support</a></li>
+              <li><a href="#en-retention">Retention and Deletion</a></li>
+              <li><a href="#en-security">Security and Your Controls</a></li>
+              <li><a href="#en-website">Language Settings on This Website</a></li>
+              <li><a href="#en-changes">Policy Updates and Contact</a></li>
+          </ol>
+        </nav>
+        <div class="sections">
+          <section id="en-scope">
+            <h2>1. Scope</h2>
+            <p>This Privacy Policy applies to NoDelay (Chinese name: 我不要拖延, the “App”), its widgets, and its companion Apple Watch app. The App helps you start with a small task through task management, a three-minute starting timer, action records, and encouraging phrases.</p>
+            <p>The App requires no account, displays no advertising, does not track you across apps, and does not collect usage data through third-party analytics or crash-reporting services. The developer does not maintain a cloud account for your tasks and does not sell or rent your personal information.</p>
+          </section>
+
+          <section id="en-local-data">
+            <h2>2. Data on Your Device</h2>
+            <p>The following data is processed on your device to provide the corresponding features and is not uploaded to the developer’s servers:</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Storage</th></tr></thead>
+                <tbody>
+                  <tr><td>Task information</td><td>Task titles you enter, identifiers, current selection, completion status, and completion dates are used to display and manage tasks.</td><td>Stored in local app data.</td></tr>
+                  <tr><td>Action records</td><td>Start times and associated task identifiers are used to calculate starts, completed tasks, and active days.</td><td>Stored and summarized on your device.</td></tr>
+                  <tr><td>Encouraging phrases and widget settings</td><td>Selected phrases, language, and rotation position are used to display content in the App and its widgets.</td><td>Shared locally between the App and its widgets on the same device.</td></tr>
+                  <tr><td>Membership status</td><td>Product identifiers, membership type, validity dates, and the latest verification time are used to confirm purchase entitlements.</td><td>Purchase status comes from Apple; necessary entitlement information is cached locally.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The App currently offers no cloud synchronization of tasks or action records and does not synchronize these records between iPhone and Apple Watch. Avoid including unnecessary sensitive information in task titles.</p>
+          </section>
+
+          <section id="en-apple">
+            <h2>3. Apple Purchases and Backups</h2>
+            <h3>Membership purchases</h3>
+            <p>The App uses Apple’s in-app purchase service for membership purchases and purchase restoration. It reads Apple-verified transactions and subscription status to confirm products, validity, and revocations. Apple handles payment; the developer does not receive your full payment card details or Apple Account password.</p>
+            <p>Apple may independently process download, purchase, device, and diagnostic information and provide sales, usage, or diagnostic reports to developers. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple’s App Store &amp; Privacy notice</a>.</p>
+            <h3>Device backups</h3>
+            <p>If you enable iCloud Backup or back up your device to a computer, the system may include local app data in the backup. Your device settings and Apple’s services control backups; the developer cannot access their contents. See <a href="https://support.apple.com/en-us/108770">Apple’s explanation of iCloud Backup</a>.</p>
+          </section>
+
+          <section id="en-permissions">
+            <h2>4. System Permissions</h2>
+            <p>The current App does not request access to location, contacts, photos, the camera, microphone, health data, advertising tracking, or notifications. Task management, timing, and local action records do not require these permissions.</p>
+            <p>Widgets use only the encouraging-phrase settings shared by this App and do not read content from other apps.</p>
+          </section>
+
+          <section id="en-support-data">
+            <h2>5. Information You Send to Support</h2>
+            <p>If you email us, we receive your email address and any name, issue description, device information, or attachments you choose to provide. We use this information only to respond, investigate issues, and handle your request, not for advertising tracking.</p>
+            <p>Your email service and our email provider process these messages. We retain support information only as long as needed to handle your request, follow up, and meet necessary legal obligations. You may email us to request access, correction, or deletion of information you have provided; we will explain any legally required retention in our response.</p>
+            <p>Remove unrelated personal information from attachments before sending them. Do not send passwords, verification codes, or full payment details.</p>
+          </section>
+
+          <section id="en-retention">
+            <h2>6. Retention and Deletion</h2>
+            <ul>
+              <li>Local tasks, action records, and settings remain on your device until you delete data through the available controls or delete the App from your device.</li>
+              <li>You can delete unfinished tasks from the task list. Deleting a task does not also remove existing start records.</li>
+              <li>To remove all local app data, choose “Delete App” in iPhone Settings. “Offload App,” which retains documents and data, does not clear these records.</li>
+              <li>Deleting the App does not automatically delete existing device backups, cancel Apple subscriptions, or delete Apple’s transaction records. Manage backups and subscriptions separately through Apple’s settings.</li>
+            </ul>
+            <p>The developer has no copy of your tasks or action records and cannot recover deleted local records for you. Restoring a device backup may restore the app data included in that backup.</p>
+          </section>
+
+          <section id="en-security">
+            <h2>7. Security and Your Controls</h2>
+            <p>The App uses the system’s app sandbox and shared widget storage to save data. Keep your system updated, protect your device with a screen lock, and manage backups and shared-device access carefully. No electronic storage method can guarantee absolute security.</p>
+            <p>You can view tasks and action records, change task completion status, and choose encouraging phrases in the App. You can also manage local data and backups through system settings. Contact us by email with privacy requests about information you have chosen to send to the developer.</p>
+            <p>If a parent or guardian believes a minor has sent personal information in a support email that should not be retained, they can contact us for assistance.</p>
+          </section>
+
+          <section id="en-website">
+            <h2>8. Language Settings on This Website</h2>
+            <p>The Privacy Policy and Support pages save your language choice in your browser’s local storage for future visits. Page scripts do not send this preference to the developer. You can remove it by clearing website data in your browser.</p>
+            <p>These two pages contain no advertising or analytics scripts and load no third-party fonts. When you visit them online, your browser still sends the hosting service the network information needed to load the page, such as an IP address. Apple links and email links lead to services that process information under their own policies.</p>
+          </section>
+
+          <section id="en-changes">
+            <h2>9. Policy Updates and Contact</h2>
+            <p>If the App’s data practices change, we will update this page and its “Last updated” date. For new features requiring your permission, we will explain the relevant processing and request the necessary permission before enabling them.</p>
+            <p>For privacy questions or data requests, email <a href="mailto:liyong.bj@hotmail.com">liyong.bj@hotmail.com</a>.</p>
+            <p>For help using the App, visit <a href="support.html">Support</a>.</p>
+          </section>
+        </div>
+      </div>
+      <footer><p>NoDelay · <a href="support.html">Support</a></p></footer>
+    </article>
+
+    <article class="policy" data-policy-language="zh-CN" lang="zh-CN">
+      <header class="hero">
+        <div class="hero-topbar">
+          <p class="eyebrow">NoDelay</p>
+          <div class="language-switcher" role="group" aria-label="语言 / Language">
+            <button class="language-button" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button class="language-button" type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="false">简体中文</button>
+          </div>
+        </div>
+        <h1>隐私政策</h1>
+        <p class="subtitle">您的任务和行动记录保存在设备本地。本政策说明本地数据、Apple 购买服务，以及您主动联系支持时的信息处理方式。</p>
+        <div class="meta"><span class="pill">最后更新：2026 年 10 月 3 日</span></div>
+      </header>
+      <div class="layout">
+        <nav aria-label="目录">
+          <p class="nav-title">目录</p>
+          <ol>
+              <li><a href="#zh-scope">适用范围</a></li>
+              <li><a href="#zh-local-data">设备上的数据</a></li>
+              <li><a href="#zh-apple">Apple 购买服务与备份</a></li>
+              <li><a href="#zh-permissions">系统权限</a></li>
+              <li><a href="#zh-support-data">主动联系支持时的信息</a></li>
+              <li><a href="#zh-retention">数据保留与删除</a></li>
+              <li><a href="#zh-security">数据安全与您的控制</a></li>
+              <li><a href="#zh-website">本页面的语言设置</a></li>
+              <li><a href="#zh-changes">政策更新与联系我们</a></li>
+          </ol>
+        </nav>
+        <div class="sections">
+          <section id="zh-scope">
+            <h2>1. 适用范围</h2>
+            <p>本隐私政策适用于“我不要拖延”（英文名称：NoDelay，以下简称“本应用”）及其小组件和配套 Apple Watch 应用。本应用帮助您从一件小事开始行动，提供任务管理、三分钟起步计时、行动记录和鼓励语句。</p>
+            <p>本应用无需注册账号，不投放广告，不进行跨应用追踪，也不通过第三方分析或崩溃上报服务收集使用数据。开发者不建立任务数据云端账户，不出售或出租您的个人信息。</p>
+          </section>
+
+          <section id="zh-local-data">
+            <h2>2. 设备上的数据</h2>
+            <p>以下数据在您的设备上处理，用于提供对应功能，不会上传至开发者服务器：</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">数据</th><th scope="col">用途</th><th scope="col">存储方式</th></tr></thead>
+                <tbody>
+                  <tr><td>任务信息</td><td>您输入的任务名称、任务标识、当前选择、完成状态和完成时间，用于展示和管理任务。</td><td>保存在本机应用数据中。</td></tr>
+                  <tr><td>行动记录</td><td>开始行动的时间及对应任务标识，用于计算开始次数、完成任务数和行动天数。</td><td>保存在本机，统计也在本机计算。</td></tr>
+                  <tr><td>鼓励语句与小组件设置</td><td>选择的语句、语言和轮换位置，用于在应用和小组件中展示内容。</td><td>通过同一设备上的共享存储供本应用及其小组件使用。</td></tr>
+                  <tr><td>会员状态</td><td>商品标识、会员类型、有效期和最近验证时间，用于确认购买权益。</td><td>从 Apple 获取购买状态，并在本机缓存必要的权益信息。</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>本应用目前不提供任务或行动记录的云同步，也不在 iPhone 与 Apple Watch 之间同步这些记录。请避免在任务名称中输入不必要的敏感信息。</p>
+          </section>
+
+          <section id="zh-apple">
+            <h2>3. Apple 购买服务与备份</h2>
+            <h3>会员购买</h3>
+            <p>本应用通过 Apple 的应用内购买服务提供会员购买和恢复购买。应用会读取经 Apple 验证的交易和订阅状态，以确认商品、有效期及撤销状态。付款由 Apple 处理，开发者不会获取您的完整银行卡信息或 Apple 账户密码。</p>
+            <p>Apple 可能独立处理下载、购买、设备和诊断信息，并向开发者提供销售、使用或诊断报告。详情请参阅 <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple 的 App Store 与隐私说明</a>。</p>
+            <h3>设备备份</h3>
+            <p>如果您开启了 iCloud 备份或使用电脑备份，系统可能将本应用的本地数据包含在设备备份中。备份由您的设备设置和 Apple 服务管理，开发者无法访问其内容。详情请参阅 <a href="https://support.apple.com/en-us/108770">Apple 的 iCloud 备份说明</a>。</p>
+          </section>
+
+          <section id="zh-permissions">
+            <h2>4. 系统权限</h2>
+            <p>本应用当前不请求位置、通讯录、照片、摄像头、麦克风、健康数据或广告追踪权限，也不请求通知权限。任务管理、计时和本地行动记录无需提供这些权限。</p>
+            <p>小组件仅使用本应用共享的鼓励语句设置，不读取其他应用的内容。</p>
+          </section>
+
+          <section id="zh-support-data">
+            <h2>5. 主动联系支持时的信息</h2>
+            <p>如果您通过邮件联系我们，我们会收到您的邮箱地址，以及您主动提供的姓名、问题描述、设备信息或附件。这些内容仅用于回复、排查问题和处理您的请求，不用于广告追踪。</p>
+            <p>邮件由您使用的邮件服务和我们的邮箱服务处理。我们仅在处理支持请求、后续沟通及履行必要法律义务所需的期间保留相关信息。您可以通过本页邮箱请求查阅、更正或删除您主动提供的信息；如有依法必须保留的部分，我们会在回复中说明。</p>
+            <p>发送附件前，请遮盖无关的个人信息。请勿发送密码、验证码或完整付款信息。</p>
+          </section>
+
+          <section id="zh-retention">
+            <h2>6. 数据保留与删除</h2>
+            <ul>
+              <li>本地任务、行动记录及设置会保存在设备上，直到您使用相应功能删除数据或从设备中删除应用。</li>
+              <li>您可以在任务列表中删除未完成任务。删除任务不会同时清除已有的开始记录。</li>
+              <li>如需清除全部本地应用数据，可在 iPhone 的系统设置中选择“删除 App”。仅选择保留文稿与数据的“卸载 App”不会清除这些记录。</li>
+              <li>删除应用不会自动删除已有的设备备份，也不会取消 Apple 订阅或删除 Apple 的交易记录。备份与订阅需在相应的 Apple 设置中管理。</li>
+            </ul>
+            <p>开发者没有您的任务或行动记录副本，无法替您恢复已删除的本地记录。恢复设备备份时，原有应用数据可能随备份恢复。</p>
+          </section>
+
+          <section id="zh-security">
+            <h2>7. 数据安全与您的控制</h2>
+            <p>本应用使用系统提供的应用沙盒和小组件共享存储保存数据。请保持系统更新、启用设备锁屏保护，并谨慎管理设备备份和共享设备访问；任何电子存储方式都无法保证绝对安全。</p>
+            <p>您可以在应用内查看任务和行动记录、变更任务完成状态、调整鼓励语句选择，也可以通过系统管理本地数据和备份。关于您向开发者主动提供的信息，您可以通过邮件提出隐私请求。</p>
+            <p>如果监护人认为未成年人通过支持邮件提供了不应保留的个人信息，可以联系我们处理。</p>
+          </section>
+
+          <section id="zh-website">
+            <h2>8. 本页面的语言设置</h2>
+            <p>隐私政策和用户支持页面会在浏览器本地保存您选择的语言，以便下次访问时沿用。该语言设置不会由页面脚本发送给开发者；清除浏览器网站数据即可移除。</p>
+            <p>这两个页面不包含广告或分析脚本，也不加载第三方字体。在线访问时，浏览器仍需向页面托管服务发送加载页面所需的网络信息，例如 IP 地址。打开 Apple 链接或邮件链接后，相关服务会按其自身政策处理信息。</p>
+          </section>
+
+          <section id="zh-changes">
+            <h2>9. 政策更新与联系我们</h2>
+            <p>如果本应用的数据处理方式发生变化，我们会更新本页面及“最后更新”日期；涉及需要您授权的新功能时，会在启用前提供相应说明并请求必要的授权。</p>
+            <p>如有隐私问题或数据处理请求，请联系：<a href="mailto:liyong.bj@hotmail.com">liyong.bj@hotmail.com</a>。</p>
+            <p>使用问题请参阅 <a href="support.html">用户支持</a>。</p>
+          </section>
+        </div>
+      </div>
+      <footer><p>我不要拖延 · <a href="support.html">用户支持</a></p></footer>
+    </article>
+  </main>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const storageKey = "action-start-page-language";
+      const pageMetadata = {
+        "zh-CN": {
+          title: "隐私政策｜我不要拖延",
+          description: "我不要拖延隐私政策：本地任务与行动记录、Apple 购买服务及支持联系方式。"
+        },
+        en: {
+          title: "Privacy Policy | NoDelay",
+          description: "Privacy Policy for NoDelay: local tasks and action records, Apple purchases, and support contact information."
+        }
+      };
+      const description = document.querySelector('meta[name="description"]');
+      const buttons = document.querySelectorAll("[data-language]");
+
+      function setLanguage(language, persist) {
+        const selectedLanguage = language === "zh-CN" ? "zh-CN" : "en";
+
+        root.dataset.policyLanguage = selectedLanguage;
+        root.lang = selectedLanguage;
+        document.title = pageMetadata[selectedLanguage].title;
+        description.content = pageMetadata[selectedLanguage].description;
+
+        buttons.forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.language === selectedLanguage));
+        });
+
+        if (persist) {
+          try {
+            localStorage.setItem(storageKey, selectedLanguage);
+          } catch (_) {
+            // The page still switches language when browser storage is unavailable.
+          }
+          window.scrollTo({ top: 0, behavior: "auto" });
+        }
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => setLanguage(button.dataset.language, true));
+      });
+
+      setLanguage(root.dataset.policyLanguage, false);
+    })();
+  </script>
+</body>
+</html>
